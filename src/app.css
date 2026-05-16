@@ -1,0 +1,37 @@
+@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource-variable/inter';
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+	--font-inter: 'Inter Variable', 'sans-serif';
+
+	--font-abril: 'Abril Fatface', 'system-ui';
+	--font-JBMono: 'JetBrains Mono Variable', 'monospace';
+}
+
+@layer base {
+	body {
+		@apply bg-bg dark:bg-dBg text-text dark:text-dText;
+	}
+	html {
+		scroll-behavior: smooth !important;
+	}
+}
+
+@theme {
+	/* Light Mode */
+	--color-text: oklch(93.74% 0.019 295.85);
+	--color-bg: oklch(10.5% 0.02 292.78);
+	--color-primary: oklch(27.83% 0.162 275.47);
+	--color-secondary: oklch(57.28% 0.043 298.1);
+	--color-accent: oklch(49.78% 0.2 284.2);
+
+	/* Dark Mode */
+	--color-dText: oklch(93.74% 0.019 295.85);
+	--color-dBg: oklch(10.5% 0.02 292.78);
+	--color-dPrimary: oklch(27.83% 0.162 275.47);
+	--color-dSecondary: oklch(57.28% 0.043 298.1);
+	--color-dAccent: oklch(49.78% 0.2 284.2);
+}
